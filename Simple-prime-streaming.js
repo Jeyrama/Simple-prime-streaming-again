@@ -8,3 +8,6 @@ You will be given two numbers: a and b, and your task will be to return b elemen
 For example:
   solve(10,5) == `19232` Because these are 5 elements from index 10 in the sequence.
 */
+
+
+// Solution
